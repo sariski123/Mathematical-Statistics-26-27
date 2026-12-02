@@ -1,8 +1,8 @@
-PWD c:/Users/Yo/OneDrive - Universidad de Salamanca/CLASE/Matemáticas/Tercero/26-27/Estadística/LaTeX
+PWD c:/Users/Yo/OneDrive - Universidad de Salamanca/CLASE/Matemáticas/Tercero/26-27/Estadística/Mathematical-Statistics-26-27
 INPUT c:/texlive/2023/texmf.cnf
 INPUT c:/texlive/2023/texmf-dist/web2c/texmf.cnf
 INPUT c:/texlive/2023/texmf-var/web2c/pdftex/pdflatex.fmt
-INPUT c:/Users/Yo/OneDrive - Universidad de Salamanca/CLASE/Matemáticas/Tercero/26-27/Estadística/LaTeX/main.tex
+INPUT c:/Users/Yo/OneDrive - Universidad de Salamanca/CLASE/Matemáticas/Tercero/26-27/Estadística/Mathematical-Statistics-26-27/main.tex
 OUTPUT main.log
 INPUT c:/texlive/2023/texmf-dist/tex/latex/base/book.cls
 INPUT c:/texlive/2023/texmf-dist/tex/latex/base/book.cls
