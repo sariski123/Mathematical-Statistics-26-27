@@ -1,0 +1,42 @@
+\ProvidesPackage{preamble} %creamos un paquete "preambulo"
+
+\documentclass[12pt,a4paper]{book}
+
+\usepackage{preamble}
+
+\begin{document}
+
+% PORTADA/PREFACIO/ÍNDICE --------------------------------------------
+
+\pagenumbering{roman}
+
+% Portada
+\input{titlepage}
+
+% Prefacio
+%\include{Chapters/preface}
+\cleardoublepage
+
+% Índice
+\let\cleardoublepage\clearpage %quita la página en blanco
+\tableofcontents
+
+% CUERPO -------------------------------------------------------------
+\mainmatter
+\pagenumbering{arabic}
+\fancychapterstyle
+%======================================================================
+
+\include{Chapters/chapter1}
+
+\include{Chapters/chapter2}
+
+\include{Chapters/chapter3}
+
+\appendix
+
+\include{Appendixes/Formulario}
+
+%======================================================================
+\end{document}
+%======================================================================
