@@ -1168,7 +1168,7 @@ Los casos 1 a 6 son todos variaciones sobre un mismo tema. Caso 1: distribución
   croupier está haciendo trampa.
 
   \item \textbf{Una empresa fabrica clips de plástico y el proceso de fabricación debe ajustarse si la probabilidad de que un clip sea defectuoso supera el $10\%$. Para investigar si es necesario un ajuste, se comprueban $500$ clips seleccionados al azar y $55$ de ellos resultan defectuosos. Probar al nivel del $95\%$ si es necesario el ajuste.}
-chal
+
   \smallskip
   \noindent\emph{Solución:} Es un problema de contraste \underline{unilateral de proporciones}. Las hipótesis son $H_0 : p = 0.1$ frente a $H_1 : p > 0.1$ y el test de hipótesis requiere un $\alpha$ intervalo de confianza $I_\Theta(\theta_0) \equiv (c, \infty)$
   \[
@@ -1184,16 +1184,17 @@ chal
     \[
       \Prob(P_n \geq c \mid H_0) = 1 - \alpha \iff \Phi(c) = 0.95 \implies c = \Phi^{-1}(\alpha) = 1.64
     \]
-    \item Regla de decisión: Rechazaremos si $P_n(\omega) \in F \coloneqq (c, \infty)$
+    \item Regla de decisión: Rechazaremos si $P_n(\omega) \in F \coloneqq (c, \infty)$ o equivalentemete $\overleftarrow{X}_n > 1,64 \cdot 0,000018 + 0,1 = 0,1221$. 
   \end{enumerate}
   Aquí no rechazamos pues
   \[
-    \overline{X}_n(\omega) = 0.11, \quad P(\omega) = 0.75 < 1.64
+    \overline{X}_n(\omega) = 0.11, \quad P(\omega)  = \frac{0,11 - 0,1}{0,00018} = 0.745 < 1.64
   \]
-  El $p$-valor es
+  O usando el $p$-valor, 
   \[
     p = \Prob(P \geq P(\omega) \mid H_0) = 1 - \Phi(0.75) = 0.23 \gg 0.05
   \]
+  Conclusi\'on: No existe evidencia estad\'istica significativa 
 
   \item \textbf{$X =$ ``coeficiente intelectual de la población'' se distribuye normalmente con una media de $100$ y una desviación típica de $15$. Un nuevo método pedagógico afirma que consigue elevarlo después de su uso durante $12$ meses. Para evaluar el método, se ha probado con un grupo de ocho alumnos que arroja los resultados $X = 90, 92, 97, 114, 115, 120, 125, 127$. Decidir si puede asumirse que efectivamente el método funciona al nivel de confianza del $95\%$. Calcular el $p$-valor.}
 
@@ -1240,9 +1241,16 @@ chal
   Las hipótesis a contrastar son ($\mu \equiv \mu_1 - \mu_2$)
   \begin{align*}
     H_0 &= \text{``el tratamiento es un placebo''} \iff \mu_1 - \mu_2 = 0; \quad X_1 - X_2 \sim \mathcal N(0, 2\sigma^2) \\
-    H_1 &= \text{``el tratamiento no es un placebo''} \iff \mu \neq 0
+    H_1 &= \text{``el tratamiento no es un placebo''} \iff \mu=\mu_1 - \mu_2 \neq 0
   \end{align*}
-  Usa el pivote
+  definimos
+  $$Z = \frac{\overline{x}_1 - \overline{x}_2 - \mu_1 - \mu_2}{\sigma \sqrt{2/n}} \sim\mathcal N(0,1) \Rightarrow Y_n = \frac{\overline{x}_1 - \overline{x}_2 }{\sigma \sqrt{2/n}}$$
+  por lo que la regla es $\Prob (|Y_n|\leq a) = \alpha$, es decir,
+  $$\Prob\left( -a \sigma \sqrt{2/n} < \overline{x}_1 - \overline{x}_2  < a \sigma \sqrt{2/n} \right)$$
+  luego la regi\'on de rechazo ser\'a
+  $$\overline{x}_1 - \overline{x}_2 \in \left( -\sqrt{2/n} a, \sqrt{2/n} a \right)$$
+  siendo $a = \Phi^{-1}\left( \frac{1+\alpha}{2} \right) = Q_{\frac{1+\alpha}{2}}$. 
+  Esto es equivalente a usar el pivote
   \[
     P \coloneqq \frac{\overline{Y}}{\sqrt{2n}\sigma} \sim \mathcal N(0, 1)
   \]

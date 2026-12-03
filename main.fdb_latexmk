@@ -1,19 +1,19 @@
 # Fdb version 4
-["makeindex main.idx"] 1796229355 "main.idx" "main.ind" "main" 1796231052 0
-  "main.idx" 1796231033 0 d41d8cd98f00b204e9800998ecf8427e "pdflatex"
+["makeindex main.idx"] 1796229355 "main.idx" "main.ind" "main" 1796295768 0
+  "main.idx" 1796295743 0 d41d8cd98f00b204e9800998ecf8427e "pdflatex"
   (generated)
   "main.ilg"
   "main.ind"
   (rewritten before read)
-["pdflatex"] 1796231029 "c:/Users/Yo/OneDrive - Universidad de Salamanca/CLASE/Matemáticas/Tercero/26-27/Estadística/Mathematical-Statistics-26-27/main.tex" "main.pdf" "main" 1796231052 0
-  "Appendixes/Formulario.aux" 1796231051 2193 0e34a9cc2f82aeb02141c6a1632272b2 "pdflatex"
+["pdflatex"] 1796295741 "c:/Users/Yo/OneDrive - Universidad de Salamanca/CLASE/Matemáticas/Tercero/26-27/Estadística/Mathematical-Statistics-26-27/main.tex" "main.pdf" "main" 1796295768 0
+  "Appendixes/Formulario.aux" 1796295763 2193 0e34a9cc2f82aeb02141c6a1632272b2 "pdflatex"
   "Appendixes/Formulario.tex" 1796229820 19704 f149fa9afa49cca7e3a367214040f670 ""
-  "Chapters/chapter1.aux" 1796231043 3712 3a4e28ac006e4863acf8eb8c5bf9f3e9 "pdflatex"
+  "Chapters/chapter1.aux" 1796295751 3712 3a4e28ac006e4863acf8eb8c5bf9f3e9 "pdflatex"
   "Chapters/chapter1.tex" 1796230040 85725 f15f572ef5b32b45491424316523e387 ""
-  "Chapters/chapter2.aux" 1796231044 2861 19d0cd06dfd2ce8cfbb9080d93274e32 "pdflatex"
+  "Chapters/chapter2.aux" 1796295752 2861 19d0cd06dfd2ce8cfbb9080d93274e32 "pdflatex"
   "Chapters/chapter2.tex" 1796230040 63751 d342464ff33405eeefb77b37969a4edb ""
-  "Chapters/chapter3.aux" 1796231048 4437 718afb0ca3f109023cb881ad53aa408f "pdflatex"
-  "Chapters/chapter3.tex" 1796230040 96365 07e1c80c0c0ff911ce9fc8c9b077ab46 ""
+  "Chapters/chapter3.aux" 1796295760 4437 d64d808da32acecc37e266e302ca19b2 "pdflatex"
+  "Chapters/chapter3.tex" 1796295739 97161 e14c33e2fa50417d58dd54a86066fa74 ""
   "Figures/LogoUsal.pdf" 1777564823 1107377 f7a64123045a06ad825a606876704a4c ""
   "c:/Users/Yo/OneDrive - Universidad de Salamanca/CLASE/Matemáticas/Tercero/26-27/Estadística/Mathematical-Statistics-26-27/main.tex" 1796231028 893 6a914e70ec48998e8503fd71f55f3abd ""
   "c:/texlive/2023/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t1.enc" 1702479021 2971 def0b6c1f0b107b3b936def894055589 ""
@@ -509,11 +509,11 @@
   "c:/texlive/2023/texmf.cnf" 1702485079 713 e69b156964470283e0530f5060668171 ""
   "command-oper.sty" 1796228907 7069 dffb85b9aa016767892e6dec8942b712 ""
   "customthm.sty" 1796228827 4228 379889a6ebfe63a07dd4e0da97af3c3e ""
-  "main.aux" 1796231051 413 54ada1d4bd562d46ecd956e8bb5edc49 "pdflatex"
+  "main.aux" 1796295763 413 54ada1d4bd562d46ecd956e8bb5edc49 "pdflatex"
   "main.ind" 1796229356 0 d41d8cd98f00b204e9800998ecf8427e "makeindex main.idx"
-  "main.out" 1796231051 9532 029bd24df3a67058ccfc9480b54475fe "pdflatex"
+  "main.out" 1796295763 9532 029bd24df3a67058ccfc9480b54475fe "pdflatex"
   "main.tex" 1796231028 893 6a914e70ec48998e8503fd71f55f3abd ""
-  "main.toc" 1796231051 4289 a356f9610f089351346186fe688c6f85 "pdflatex"
+  "main.toc" 1796295763 4289 f2b6870c36ac6e3fd757b96aebe2a472 "pdflatex"
   "preamble.sty" 1796229476 8568 df591b99a38c636a405d69299aa43735 ""
   "titlepage.tex" 1796231025 633 1a4fd75d6d02dcf8c2a11669a99b9b3e ""
   (generated)

@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023) (preloaded format=pdflatex 2023.12.13)  2 DEC 2026 18:03
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023) (preloaded format=pdflatex 2023.12.13)  3 DEC 2026 12:02
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -2932,7 +2932,7 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
 [79]
-Overfull \hbox (10.96541pt too wide) in paragraph at lines 1203--1204
+Overfull \hbox (10.96541pt too wide) in paragraph at lines 1204--1205
 $[]$
  []
 
@@ -2952,10 +2952,6 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
 [81]
-Overfull \hbox (6.0999pt too wide) detected at line 1328
- \OMS/lmsy/m/n/12 ([])  \OT1/lmr/m/n/12 1\OML/lmm/m/it/12 =k < e[]  \OMS/lmsy/m/n/12 ([])  [] \OT1/lmr/m/n/12 1\OML/lmm/m/it/12 =k < n[]\OT1/lmr/m/n/12 2[][](\OML/lmm/m/it/12 ^^V[] \OMS/lmsy/m/n/12 ^^@ \OML/lmm/m/it/12 ^^V[]\OT1/lmr/m/n/12 ) + \OML/lmm/m/it/12 ^^V[] \OMS/lmsy/m/n/12 ^^@ \OML/lmm/m/it/12 ^^V[][]=\OT1/lmr/m/n/12 (2\OML/lmm/m/it/12 ^^[[]\OT1/lmr/m/n/12 )
- []
-
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
@@ -2964,6 +2960,10 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
 [82]
+Overfull \hbox (6.0999pt too wide) detected at line 1336
+ \OMS/lmsy/m/n/12 ([])  \OT1/lmr/m/n/12 1\OML/lmm/m/it/12 =k < e[]  \OMS/lmsy/m/n/12 ([])  [] \OT1/lmr/m/n/12 1\OML/lmm/m/it/12 =k < n[]\OT1/lmr/m/n/12 2[][](\OML/lmm/m/it/12 ^^V[] \OMS/lmsy/m/n/12 ^^@ \OML/lmm/m/it/12 ^^V[]\OT1/lmr/m/n/12 ) + \OML/lmm/m/it/12 ^^V[] \OMS/lmsy/m/n/12 ^^@ \OML/lmm/m/it/12 ^^V[][]=\OT1/lmr/m/n/12 (2\OML/lmm/m/it/12 ^^[[]\OT1/lmr/m/n/12 )
+ []
+
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
@@ -2980,7 +2980,7 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
 [84]
-Overfull \hbox (10.96541pt too wide) in paragraph at lines 1430--1431
+Overfull \hbox (10.96541pt too wide) in paragraph at lines 1438--1439
 $[]$
  []
 
@@ -2992,7 +2992,7 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
 [85]
-Overfull \hbox (40.35089pt too wide) in paragraph at lines 1476--1478
+Overfull \hbox (40.35089pt too wide) in paragraph at lines 1484--1486
 \T1/lmr/m/n/12 contraste uni-la-te-ral su-pe-rior, lue-go sa-be-mos que la re-gión de re-cha-zo es $\OML/lmm/m/it/12 F \OT1/lmr/m/n/12 = []\OML/lmm/m/it/12 F[]\OT1/lmr/m/n/12 (\OML/lmm/m/it/12 \OT1/lmr/m/n/12 )\OML/lmm/m/it/12 ; \OMS/lmsy/m/n/12 1[] \OT1/lmr/m/n/12 =
  []
 
@@ -3004,10 +3004,6 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
 [86]
-Overfull \hbox (29.70389pt too wide) in paragraph at lines 1546--1547
-$[]$ 
- []
-
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
@@ -3015,7 +3011,12 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller to compensate:
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
-[87])
+[87]
+Overfull \hbox (29.70389pt too wide) in paragraph at lines 1554--1555
+$[]$ 
+ []
+
+)
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
@@ -3119,7 +3120,7 @@ Here is how much of TeX's memory you used:
  1141 hyphenation exceptions out of 8191
  114i,19n,121p,1727b,2597s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <c:/texlive/2023/texmf-dist/fonts/type1/public/esint-type1/esint10.pfb><c:/texlive/2023/texmf-dist/fonts/type1/public/amsfonts/latxfont/line10.pfb><c:/texlive/2023/texmf-dist/fonts/type1/public/lm/lmbx12.pfb><c:/texlive/2023/texmf-dist/fonts/type1/public/lm/lmbx8.pfb><c:/texlive/2023/texmf-dist/fonts/type1/public/lm/lmbxi10.pfb><c:/texlive/2023/texmf-dist/fonts/type1/public/lm/lmcsc10.pfb><c:/texlive/2023/texmf-dist/fonts/type1/public/lm/lmex10.pfb><c:/texlive/2023/texmf-dist/fonts/type1/public/lm/lmmi10.pfb><c:/texlive/2023/texmf-dist/fonts/type1/public/lm/lmmi12.pfb><c:/texlive/2023/texmf-dist/fonts/type1/public/lm/lmmi6.pfb><c:/texlive/2023/texmf-dist/fonts/type1/public/lm/lmmi8.pfb><c:/texlive/2023/texmf-dist/fonts/type1/public/lm/lmr10.pfb><c:/texlive/2023/texmf-dist/fonts/type1/public/lm/lmr12.pfb><c:/texlive/2023/texmf-dist/fonts/type1/public/lm/lmr17.pfb><c:/texlive/2023/texmf-dist/fonts/type1/public/lm/lmr6.pfb><c:/texlive/2023/texmf-dist/fonts/type1/public/lm/lmr7.pfb><c:/texlive/2023/texmf-dist/fonts/type1/public/lm/lmr8.pfb><c:/texlive/2023/texmf-dist/fonts/type1/public/lm/lmri12.pfb><c:/texlive/2023/texmf-dist/fonts/type1/public/lm/lmss10.pfb><c:/texlive/2023/texmf-dist/fonts/type1/public/lm/lmss8.pfb><c:/texlive/2023/texmf-dist/fonts/type1/public/lm/lmssbo10.pfb><c:/texlive/2023/texmf-dist/fonts/type1/public/lm/lmssbx10.pfb><c:/texlive/2023/texmf-dist/fonts/type1/public/lm/lmsso10.pfb><c:/texlive/2023/texmf-dist/fonts/type1/public/lm/lmsy10.pfb><c:/texlive/2023/texmf-dist/fonts/type1/public/lm/lmsy6.pfb><c:/texlive/2023/texmf-dist/fonts/type1/public/lm/lmsy8.pfb><c:/texlive/2023/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm10.pfb><c:/texlive/2023/texmf-dist/fonts/type1/public/cm-super/sfxc1200.pfb>
-Output written on main.pdf (99 pages, 2042764 bytes).
+Output written on main.pdf (99 pages, 2043985 bytes).
 PDF statistics:
  1344 PDF objects out of 1440 (max. 8388607)
  1144 compressed objects within 12 object streams
